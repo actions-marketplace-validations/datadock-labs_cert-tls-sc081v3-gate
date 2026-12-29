@@ -1,0 +1,7 @@
+node_modules/
+*.sarif
+*.csv
+coverage/
+.DS_Store
+Thumbs.db
+datadock-cert-tls-*.json

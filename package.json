@@ -1,0 +1,51 @@
+{
+  "name": "@datadock-labs/cert-tls-sc081v3-gate",
+  "version": "1.0.0",
+  "description": "Offline X.509 certificate expiry, CA/B Forum SC-081v3 (200d/100d/47d) and TLS/Ingress/IaC compliance gate. Zero dependencies, zero egress, SARIF 2.1.0.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "cert-tls-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "x509",
+    "tls",
+    "ssl",
+    "certificate",
+    "sc-081v3",
+    "cab-forum",
+    "pki",
+    "cert-manager",
+    "nginx",
+    "kubernetes",
+    "terraform",
+    "bicep",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/cert-tls-sc081v3-gate.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
